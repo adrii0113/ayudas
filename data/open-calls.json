@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -7,7 +7,7 @@
     "bdnsCode": "945973",
     "title": "BBRR_SUBVENCIÓN CONCURRENCIA NO COMPETITIVA_SISMO_GRANADA",
     "organism": "CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
-    "opensAt": null,
+    "opensAt": "2026-12-04",
     "closesAt": null,
     "windowText": "Al día siguiente a la publicación del extracto — 4 meses desde la apertura",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945973",
@@ -124,16 +124,6 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936556",
     "publishedAt": "2026-10-20"
-   },
-   {
-    "bdnsCode": "936172",
-    "title": "AYUDA ART 27 LO 1/2004 IAM_2026_AYU27ZA11",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936172",
-    "publishedAt": "2026-10-19"
    }
   ],
   "CN": [
@@ -146,6 +136,46 @@
     "windowText": "Desde las 00:00 h del siguiente día hábil al de la publicación extracto convocatoriaen el BOC — hasta las 23:59 horas del día 18 de diciembre de 2026 (hora de Canarias)",
     "url": "Sí",
     "publishedAt": "2026-11-18"
+   },
+   {
+    "bdnsCode": "946837",
+    "title": "SDF2026TF00032 Ayuda Emergencia Social 2026",
+    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
+    "opensAt": "2026-03-15",
+    "closesAt": "2026-12-31",
+    "windowText": "SDF2026TF00032 Ayuda Emergencia Social 2026 — Sin plazo de solicitud",
+    "url": "www.gobiernodecanarias.org/dsidj",
+    "publishedAt": "2026-12-03"
+   },
+   {
+    "bdnsCode": "946834",
+    "title": "SDF2026TF00119 Ayuda Emergencia Social 2026",
+    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
+    "opensAt": "2026-09-30",
+    "closesAt": "2026-12-31",
+    "windowText": "SDF2026TF00119 Ayuda Emergencia Social 2026 — Sin  plazo de solicitud",
+    "url": "www.gobiernodecanarias.org/dsidj",
+    "publishedAt": "2026-12-03"
+   },
+   {
+    "bdnsCode": "946503",
+    "title": "SDF2026TF00138 Ayudas de emergencia social 2026",
+    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
+    "opensAt": "2026-11-05",
+    "closesAt": "2026-12-31",
+    "windowText": "SDF2026TF00138 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
+    "url": "www.gobiernodecanarias.org.dgijif",
+    "publishedAt": "2026-12-02"
+   },
+   {
+    "bdnsCode": "946502",
+    "title": "SDFTF2026TF00121 Ayudas de emergencia social 2026",
+    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
+    "opensAt": "2026-10-07",
+    "closesAt": "2026-12-31",
+    "windowText": "SDFTF2026TF00121 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
+    "url": "www.gobiernodecanarias.org.dgijif",
+    "publishedAt": "2026-12-02"
    },
    {
     "bdnsCode": "937605",
@@ -238,36 +268,6 @@
     "publishedAt": "2026-09-14"
    },
    {
-    "bdnsCode": "926974",
-    "title": "SDF2026TF00028 Ayuda de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-03-06",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00028 Ayuda de emergencia social 2026 — SDF2026TF00028 Ayuda de emergencia social 2026",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-08-28"
-   },
-   {
-    "bdnsCode": "926206",
-    "title": "SDF2025TF00108 Ayudas de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2025-11-24",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2025TF00108 Ayudas de emergencia social 2026 — SDF2025TF00108 Ayudas de emergencia social 2026",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-08-24"
-   },
-   {
-    "bdnsCode": "926204",
-    "title": "SDF2025GC00040 Ayudas de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-09-25",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2025GC00040 Ayudas de emergencia social 2026 — SDF2025GC00040 Ayudas de emergencia social 2026",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-08-24"
-   },
-   {
     "bdnsCode": "941250",
     "title": "Subvenciones a empresas y organismos equiparados  del sector privado que hayan participado en la formación profesional del alumnado  de ciclos formativos de Grados D y E de Formación profesional, CURSO 2025/2026",
     "organism": "CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES",
@@ -321,16 +321,6 @@
    }
   ],
   "CL": [
-   {
-    "bdnsCode": "937579",
-    "title": "Orden de 29 de octubre de 2026, de la Consejería de Industria, Universidades, Empleo y Comercio, por la que se convocan ayudas al estudio al alumnado que curse estudios universitarios en la comunidad de Castilla y León durante el curso académico 2026-2027",
-    "organism": "CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
-    "opensAt": "2026-11-06",
-    "closesAt": "2026-12-03",
-    "windowText": null,
-    "url": "https://www.tramitacastillayleon.jcyl.es/",
-    "publishedAt": "2026-10-23"
-   },
    {
     "bdnsCode": "932041",
     "title": "Orden de 28/09/2026 de la Consejería de Movilidad, Transformación Digital e Inteligencia Artificial por la que se convocan subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León.",
@@ -547,6 +537,16 @@
    }
   ],
   "CE": [
+   {
+    "bdnsCode": "946649",
+    "title": "CONVENIO SUBVENCIÓN NOMINATIVA PROYECTO INTERVENCIÓN COMUNITARIA INTERCULTURAL (ICI) CRUZ ROJA 2026",
+    "organism": "CONSEJERÍA DE SANIDAD Y SERVICIOS SOCIALES",
+    "opensAt": "2026-12-03",
+    "closesAt": "2026-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946649",
+    "publishedAt": "2026-12-03"
+   },
    {
     "bdnsCode": "936506",
     "title": "CONVOCATORIA EN REGIMEN DE CONCURRENCIA COMPETITIVA DE AYUDAS PARA ESTUDIOS UNIVERSITARIOS Y OTROS DURANTE EL CURSO 2026/2027",
@@ -848,16 +848,6 @@
   ],
   "GA": [
    {
-    "bdnsCode": "939151",
-    "title": "Orden de 22 de octubre de 2026 por la que se establecen las bases reguladoras y se convocan ayudas de movilidad para el alumnado de ciclos formativos de grado básico y grado medio de c. educa. públicos Erasmus+ 2025-1-ES01-KA121-VET-000332915  curso 26-27",
-    "organism": "CONSELLERÍA DE EDUCACIÓN, CIENCIA, UNIVERSIDADES E FORMACIÓN PROFESIONAL",
-    "opensAt": "2026-11-04",
-    "closesAt": "2026-12-03",
-    "windowText": "Día seguinte ao da publicación desta convocatoria no Diario Oficial de Galicia — 1 mes",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939151",
-    "publishedAt": "2026-10-30"
-   },
-   {
     "bdnsCode": "925541",
     "title": "Convenio de colaboración entre a Consellería de Cultura, Lingua e Xuventude e a Fundación Semana Verde de Galicia para a organización e o desenvolvemento dun Encontro informático no ano 2026",
     "organism": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
@@ -990,16 +980,6 @@
     "windowText": "No tiene — No tiene",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936755",
     "publishedAt": "2026-10-21"
-   },
-   {
-    "bdnsCode": "936255",
-    "title": "BECAS COMPLEMENTARIAS ESTUDIOS UNIVERSITARIOS FUERA DE LA C.A.R. CURSO 2026/2027",
-    "organism": "CONSEJERÍA DE EDUCACIÓN Y EMPLEO",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "El día siguiente a su publicación en el BOR — A los veinte días hábiles desde el día siguiente de su publicación en BOR",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936255",
-    "publishedAt": "2026-10-19"
    }
   ],
   "ML": [
