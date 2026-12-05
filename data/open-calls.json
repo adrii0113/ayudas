@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04",
+ "generatedAt": "2026-12-05",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -114,16 +114,6 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938500",
     "publishedAt": "2026-10-28"
-   },
-   {
-    "bdnsCode": "936556",
-    "title": "AYUDA ART 27 L.O. 1/2004  IAM_2026_AYU27ZA14",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936556",
-    "publishedAt": "2026-10-20"
    }
   ],
   "CN": [
@@ -136,6 +126,16 @@
     "windowText": "Desde las 00:00 h del siguiente día hábil al de la publicación extracto convocatoriaen el BOC — hasta las 23:59 horas del día 18 de diciembre de 2026 (hora de Canarias)",
     "url": "Sí",
     "publishedAt": "2026-11-18"
+   },
+   {
+    "bdnsCode": "947073",
+    "title": "SDF2026TF00010 Ayudas de emergencia social 2026",
+    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
+    "opensAt": "2026-01-22",
+    "closesAt": "2026-12-31",
+    "windowText": "SDF2026TF00010 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
+    "url": "www.gobiernodecanarias.org.dgijif",
+    "publishedAt": "2026-12-04"
    },
    {
     "bdnsCode": "946837",
@@ -546,16 +546,6 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946649",
     "publishedAt": "2026-12-03"
-   },
-   {
-    "bdnsCode": "936506",
-    "title": "CONVOCATORIA EN REGIMEN DE CONCURRENCIA COMPETITIVA DE AYUDAS PARA ESTUDIOS UNIVERSITARIOS Y OTROS DURANTE EL CURSO 2026/2027",
-    "organism": "CONSEJERÍA DE EDUCACIÓN, CULTURA Y JUVENTUD",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "día siguiente publicación de la convocatoria en BOCCE — 15 días hábiles a partir de la publicación del extracto en BOCCE",
-    "url": "www.ceuta.es",
-    "publishedAt": "2026-10-20"
    }
   ],
   "MD": [
