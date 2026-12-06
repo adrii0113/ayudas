@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05",
+ "generatedAt": "2026-12-06",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -960,30 +960,9 @@
     "windowText": "Desde el día en que el alumno inicie su participación en la etapa formativa — Un mes desde el día en que el alumno inicie su participación en la etapa formativa",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942752",
     "publishedAt": "2026-11-17"
-   },
-   {
-    "bdnsCode": "936755",
-    "title": "Convenio Erasmus Rural 2026",
-    "organism": "CONSEJERÍA DE POLÍTICA LOCAL, INFRAESTRUCTURAS Y LUCHA CONTRA LA DESPOBLACIÓN",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "No tiene — No tiene",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936755",
-    "publishedAt": "2026-10-21"
    }
   ],
-  "ML": [
-   {
-    "bdnsCode": "936866",
-    "title": "concesión de becas por asistencia a programas PISEL / talleres terapéuticos/prelaborales propios o concertados dirigidos a personas con trastorno mental/personas en riesgo de exclusión u otros sujetos\nAGOSTO-OCTUBRE 2026",
-    "organism": "CONSEJERÍA DE POLÍTICAS SOCIALES Y SALUD PÚBLICA",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "SIN PLAZO DE SOLICITUD — SIN PLAZO DE SOLICITUD",
-    "url": "WWW.MELILLA.ES",
-    "publishedAt": "2026-10-21"
-   }
-  ],
+  "ML": [],
   "PV": [],
   "AS": [
    {
