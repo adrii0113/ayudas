@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -694,16 +694,6 @@
   ],
   "VC": [
    {
-    "bdnsCode": "930830",
-    "title": "Subvenciones para la realización del informe de evaluación del edificio de uso residencial de vivienda en la Comunitat Valenciana (IEEV.CV)",
-    "organism": "SECRETARÍA AUTONÓMICA DE VIVIENDA",
-    "opensAt": "2026-10-06",
-    "closesAt": "2026-12-07",
-    "windowText": "DÍA SIGUIENTE AL DE LA PUBLICACIÓN DE LA CONVOCATORIA EN EL DOGV — DOS MESES CONTADOS A PARTIR DEL DÍA SIGUIENTE DE LA PUBLICACIÓN DE LA CONVOCATORIA EN EL DOGV",
-    "url": "https://sede.gva.es/es/detall-tramit?id_proc=112181",
-    "publishedAt": "2026-09-22"
-   },
-   {
     "bdnsCode": "943787",
     "title": "BASES Y CONVOCATORIA REHABILITACIÓN DE VIVIENDAS VACÍAS PARA ALQUILER SOCIAL 2026 (RHVV26)",
     "organism": "SECRETARÍA AUTONÓMICA DE VIVIENDA",
@@ -794,46 +784,6 @@
     "windowText": "Desde el día siguiente al de la publicación de la convocatoria en D.O.E. — Quince días hábiles contados desde el día siguiente al de la publicación convocat. en DOE",
     "url": "https://www.juntaex.es/w/0702624",
     "publishedAt": "2026-11-09"
-   },
-   {
-    "bdnsCode": "937531",
-    "title": "Ayudas curso 2026/2027. Linea C. PSICOTERAPIA, destinadas al alumnado con necesidades específicas de apoyo educativo, según Resolución de convocatoria de 16 de octubre de 2026.",
-    "organism": "ENTE PÚBLICO EXTREMEÑO DE SERVICIOS EDUCATIVOS COMPLEMENTARIOS",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA EN DOE — 15 días hábiles contados a partir del siguiente al de la publicación de la convocatoria en el DOE",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937531",
-    "publishedAt": "2026-10-23"
-   },
-   {
-    "bdnsCode": "937529",
-    "title": "Ayudas curso 2026/2027. Linea A. Logopedia, destinadas al alumnado con necesidades específicas de apoyo educativo, según Resolución de 16 de octubre de 2026.",
-    "organism": "ENTE PÚBLICO EXTREMEÑO DE SERVICIOS EDUCATIVOS COMPLEMENTARIOS",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "DÍA SIGUIENTE A LA PUBLICACIÓN DE LA CONVOCATORIA EN DOE — 15 días hábiles contados a partir del día siguiente al de la publicación de la convocatoria en DOE",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937529",
-    "publishedAt": "2026-10-23"
-   },
-   {
-    "bdnsCode": "937509",
-    "title": "Ayudas Curso 26/27 Linea C. Transporte Diario, al alumnado enseñanzas postobligatorias no universitarias centros públicos Extremadura, según Resolución de 1 de octubre de 2026",
-    "organism": "ENTE PÚBLICO EXTREMEÑO DE SERVICIOS EDUCATIVOS COMPLEMENTARIOS",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "AL DIA SIGUIENTE DESDE LA PUBLICACION CONVOCATORIA EN EL DOE — 15 DIAS HÁBILES CONTADOS A PARTIR DEL SIGUIENTE AL DE LA PUBLICACIÓN EN EL DOE",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937509",
-    "publishedAt": "2026-10-23"
-   },
-   {
-    "bdnsCode": "937508",
-    "title": "Ayudas Curso 26/27 Linea B. Transporte fin de semana, al alumnado enseñanzas postobligatorias no universitarias centros públicos Extremadura, según Resolución de 1 de octubre de 2026.",
-    "organism": "ENTE PÚBLICO EXTREMEÑO DE SERVICIOS EDUCATIVOS COMPLEMENTARIOS",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "AL DIA SIGUIENTE DE LA PUBLICACIÓN CONVOCATORIA EN DOE — 15 DIAS HÁBILES CONTADOS A PARTIR DEL SIGUIENTE AL DE LA PUBLICACIÓN EN EL DOE",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937508",
-    "publishedAt": "2026-10-23"
    }
   ],
   "GA": [
@@ -859,7 +809,7 @@
    },
    {
     "bdnsCode": "945290",
-    "title": "Subvención para obtención do permiso de conducir clases A2 e B",
+    "title": "Subvención para la obtención de los permisos de conducir de las clases A2 y B",
     "organism": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
     "opensAt": "2026-12-15",
     "closesAt": "2027-03-15",
@@ -900,6 +850,16 @@
   ],
   "IB": [
    {
+    "bdnsCode": "947247",
+    "title": "Convocatoria de ayudas de formación de profesorado universitario para áreas con déficit estructural de personal acreditado de medicina y enfermería (FPU-MEIN-CAIB 2027), así como las correspondientes subvenciones para tasas académicas",
+    "organism": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+    "opensAt": "2027-01-27",
+    "closesAt": "2027-02-26",
+    "windowText": "finalitza a les 13:00:00 hores del 26 de febrer de 2027",
+    "url": "http://dguni.caib.es",
+    "publishedAt": "2026-12-08"
+   },
+   {
     "bdnsCode": "940179",
     "title": "Resolución del Consejero de Educación y Universidades por la cual se convocan ayudas para financiar actividades del programa \"Viu la cultura\" para el curso 2026-2027",
     "organism": "DIRECCIÓN GENERAL DE INNOVACIÓN Y COMUNIDAD EDUCATIVA",
@@ -908,6 +868,16 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940179",
     "publishedAt": "2026-11-05"
+   },
+   {
+    "bdnsCode": "947248",
+    "title": "Convocatoria de ayudas de formación de profesorado universitario (FPU) para áreas con déficit estructural de personal acreditado, así como las correspondientes subvenciones para tasas académicas (FPU-CAIB 2027)",
+    "organism": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+    "opensAt": "2027-01-27",
+    "closesAt": null,
+    "windowText": "A les 13.00.00 hores del 26 de febrer de 2027",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947248",
+    "publishedAt": "2026-12-08"
    },
    {
     "bdnsCode": "940987",
