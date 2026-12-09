@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-09",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -344,6 +344,36 @@
     "publishedAt": "2026-11-19"
    },
    {
+    "bdnsCode": "947504",
+    "title": "Resolución 04/12/2026: ayudas de Emergencia Social 2027.",
+    "organism": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+    "opensAt": "2027-01-04",
+    "closesAt": "2027-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947504",
+    "publishedAt": "2026-12-09"
+   },
+   {
+    "bdnsCode": "947500",
+    "title": "Resolución de 04/12/2026: crédito presupuestario disponible de ayudas a Familias Numerosas 2027",
+    "organism": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+    "opensAt": "2027-01-01",
+    "closesAt": "2027-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947500",
+    "publishedAt": "2026-12-09"
+   },
+   {
+    "bdnsCode": "947493",
+    "title": "Resolución de 04/12/2026: Convocatoria Ingreso Mínimo de Solidaridad 2027",
+    "organism": "VICECONSEJERÍA DE SERVICIOS Y PRESTACIONES SOCIALES",
+    "opensAt": "2027-01-04",
+    "closesAt": "2027-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947493",
+    "publishedAt": "2026-12-09"
+   },
+   {
     "bdnsCode": "945336",
     "title": "SUBV. DEPORTISTAS ÉLITE 2026",
     "organism": "VICECONSEJERÍA DE CULTURA Y DEPORTES",
@@ -389,7 +419,7 @@
     "bdnsCode": "946400",
     "title": "Convocatoria de ayudas al estudiantado universitario de centros adscritos (ACA 2026-2027)",
     "organism": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
-    "opensAt": null,
+    "opensAt": "2026-12-10",
     "closesAt": "2027-01-25",
     "windowText": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946400",
@@ -806,6 +836,16 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/927442",
     "publishedAt": "2026-09-02"
+   },
+   {
+    "bdnsCode": "947512",
+    "title": "ORDEN de 26 de noviembre de 2026 , por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles sin",
+    "organism": "CONSELLERÍA DE MEDIO AMBIENTE Y CAMBIO CLIMÁTICO",
+    "opensAt": "2026-12-12",
+    "closesAt": "2027-01-12",
+    "windowText": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial  — 12 de enero de 2027",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947512",
+    "publishedAt": "2026-12-09"
    },
    {
     "bdnsCode": "945290",
