@@ -1,8 +1,28 @@
 {
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
+   {
+    "bdnsCode": "948057",
+    "title": "Resolución de 2 de diciembre de 2026, del Instituto Andaluz de la Mujer, por la que se convocan ayudas económicas, en régimen de concurrencia no competitiva, Línea 2 yudas económicas a víctimas de violencia de género con insuficiencia de recursos",
+    "organism": "INSTITUTO ANDALUZ DE LA MUJER",
+    "opensAt": "2027-01-01",
+    "closesAt": "2027-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948057",
+    "publishedAt": "2026-12-11"
+   },
+   {
+    "bdnsCode": "948056",
+    "title": "Resolución de 2 de diciembre de 2026, del Instituto Andaluz de la Mujer, por la que se convocan ayudas económicas, en régimen de concurrencia no competitiva, Línea 1 Ayudas económicas a víctimas de violencia de género, recuperacion psicosocial 2027",
+    "organism": "INSTITUTO ANDALUZ DE LA MUJER",
+    "opensAt": "2027-01-01",
+    "closesAt": "2027-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948056",
+    "publishedAt": "2026-12-11"
+   },
    {
     "bdnsCode": "945973",
     "title": "BBRR_SUBVENCIÓN CONCURRENCIA NO COMPETITIVA_SISMO_GRANADA",
@@ -342,6 +362,16 @@
     "windowText": "Desde el día siguiente a la publicación de la presente convcocatoria — Hasta el 15 de diciembre de 2026",
     "url": "https://www.jccm.es",
     "publishedAt": "2026-11-19"
+   },
+   {
+    "bdnsCode": "948107",
+    "title": "Resolcuión de 10/12/2026 sobre crédito presupuestario disponible programas Autonomía Personal 2027",
+    "organism": "DIRECCIÓN GENERAL DE INFANCIA Y FAMILIA",
+    "opensAt": "2027-01-01",
+    "closesAt": "2027-12-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948107",
+    "publishedAt": "2026-12-11"
    },
    {
     "bdnsCode": "947648",
@@ -784,16 +814,6 @@
     "publishedAt": "2026-11-12"
    },
    {
-    "bdnsCode": "937988",
-    "title": "Resolución de la Conselleria de Educación, Cultura y Universidades, por la que se convocan, para el curso 2026-2027, las ayudas complementarias a las becas para la actividad de movilidad de estudiantes por estudios del programa ERASMUS+.",
-    "organism": "SECRETARÍA AUTONÓMICA DE UNIVERSIDADES",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Al dia siguiente de la publicación en el DOGV — 15 días hábiles a contar desde el día siguiente a su publicación en el DOGV.",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937988",
-    "publishedAt": "2026-10-26"
-   },
-   {
     "bdnsCode": "937126",
     "title": "RESOL.DE LA SECRETARÍA AUTONÓMICA DE EDUCACIÓN POR LA QUE SE REGULA Y SE CONCEDE UNA SUBV. DIRECTA A LA ASOC. JUAN PABLO II-GITANOS Y MARGINADOS PARA FINANCIAR PARCIALMENTE EL COSTE DEL SERV. COMP. DE TRANSP. ESCOLAR PARA EL EJ. 2026",
     "organism": "SECRETARÍA AUTONÓMICA DE EDUCACIÓN",
@@ -852,8 +872,8 @@
     "title": "ORDEN de 26 de noviembre de 2026 , por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles sin",
     "organism": "CONSELLERÍA DE MEDIO AMBIENTE Y CAMBIO CLIMÁTICO",
     "opensAt": "2026-12-12",
-    "closesAt": "2027-01-12",
-    "windowText": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial  — 12 de enero de 2027",
+    "closesAt": "2027-01-11",
+    "windowText": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial  — 11 de enero de 2027",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947512",
     "publishedAt": "2026-12-09"
    },
@@ -878,6 +898,16 @@
     "publishedAt": "2026-11-13"
    },
    {
+    "bdnsCode": "948036",
+    "title": "Orden de 1 de diciembre de 2026 por la que se establecen las bases reguladoras del programa de incentivos a las empresas de inserción (EI) y a sus entidades promotoras, y se procede a su convocatoria para el año 2026 (códigos  TR356A Y TR356C)",
+    "organism": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+    "opensAt": "2026-12-29",
+    "closesAt": "2027-08-31",
+    "windowText": "El octavo día hábil siguiente al de la publicación en el DOG a las 9:horas n el D — El 31 de agosto de 2027 a las 20:00 horas.",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948036",
+    "publishedAt": "2026-12-11"
+   },
+   {
     "bdnsCode": "928924",
     "title": "Convenio colaboración Consellería de Cultura, Lengua y Juventud de la Xunta de Galicia y el Consorcio para el Desarrollo de Aplicaciones para la Gestión Universitaria para la puesta en marcha en 2026 y 2027 programa integral de formación y mentoring",
     "organism": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
@@ -896,6 +926,16 @@
     "windowText": "Desde la entrada en vigor de la orden",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937925",
     "publishedAt": "2026-10-26"
+   },
+   {
+    "bdnsCode": "948125",
+    "title": "Convocatoria subvencións para impartición de cursos STEP Programa FSE+ Galicia 2021-2027 (código de procedemento TR301Z)",
+    "organism": "CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "desde la fecha de entrada en vigor de la convocatoria (7 días naturales de su publicación en el Diar — Un mes desde la entrada en vigor",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948125",
+    "publishedAt": "2026-12-11"
    }
   ],
   "IB": [
@@ -995,16 +1035,6 @@
   "ML": [],
   "PV": [],
   "AS": [
-   {
-    "bdnsCode": "940952",
-    "title": "Ayudas a profesionales para la estancia y asistencia actividades formativas de larga duración 2026",
-    "organism": "CONSEJERÍA DE SALUD",
-    "opensAt": "2026-11-18",
-    "closesAt": "2026-12-10",
-    "windowText": "Día sig publicación extracto convocatoria BOPA — 15 días desde sig publicación extracto en BOPA",
-    "url": "https://miprincipado.asturias.es/bopa/2026/11/17/2026-09348.pdf",
-    "publishedAt": "2026-11-09"
-   },
    {
     "bdnsCode": "940580",
     "title": "CONCESIÓN DIRECTA ALUMNOS ESCUELAS TALLER",
