@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-16",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -22,6 +22,36 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948056",
     "publishedAt": "2026-12-11"
+   },
+   {
+    "bdnsCode": "948859",
+    "title": "esolución de 15 de diciembre de 2026 Ayudas Indiv.Transporte escolar 26-27",
+    "organism": "CONSEJERÍA DE EDUCACIÓN",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "A partir del día siguiente de la publicación extracto en BOJA. — Un mes a partir del día siguiente de la publicación extracto en BOJA.",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948859",
+    "publishedAt": "2026-12-15"
+   },
+   {
+    "bdnsCode": "948858",
+    "title": "esolución de 15 de diciembre de 2026 Ayudas Indiv.Transporte escolar 26-27",
+    "organism": "CONSEJERÍA DE EDUCACIÓN",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "A partir del día siguiente de la publicación extracto en BOJA. — Un mes a partir del día siguiente de la publicación extracto en BOJA.",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948858",
+    "publishedAt": "2026-12-15"
+   },
+   {
+    "bdnsCode": "948714",
+    "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Inclusión, Convivencia y Participación por la que se efectúa la convocatoria pública de la Beca Andalucía Segunda Oportunidad curso 2026-27",
+    "organism": "CONSEJERÍA DE EDUCACIÓN",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "A partir del día siguiente publicación extracto en BOJA — Un mes, a partir día siguiente publicación extracto en BOJA",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948714",
+    "publishedAt": "2026-12-15"
    },
    {
     "bdnsCode": "945973",
@@ -344,16 +374,6 @@
   ],
   "CM": [
    {
-    "bdnsCode": "943193",
-    "title": "Resolución de 18/11/2026 por la que se convocan para 2026, ayudas al arrendamiento de viviendas dirigidas a mujeres víctimas de violencia de género en CLM",
-    "organism": "DIRECCIÓN GENERAL DE VIVIENDA",
-    "opensAt": "2026-11-27",
-    "closesAt": "2026-12-15",
-    "windowText": "Desde el día siguiente a la publicación de la presente convcocatoria — Hasta el 15 de diciembre de 2026",
-    "url": "https://www.jccm.es",
-    "publishedAt": "2026-11-19"
-   },
-   {
     "bdnsCode": "948317",
     "title": "Resolución de 11/12/2026: disponibilidad presupuestaria ayudas Acogimiento Familiar 2027",
     "organism": "DIRECCIÓN GENERAL DE INFANCIA Y FAMILIA",
@@ -474,6 +494,16 @@
     "windowText": null,
     "url": "Portal tràmits",
     "publishedAt": "2026-12-14"
+   },
+   {
+    "bdnsCode": "948819",
+    "title": "Ayudas económicas para promover la preparación y participación en los procesos selectivos para el acceso al cuerpo superior de inspectores de trabajo y subinspectores laborales y Seguridad Social",
+    "organism": "DEPARTAMENT D'EMPRESA I TREBALL",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial — 20 Dies Hàbils",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948819",
+    "publishedAt": "2026-12-15"
    },
    {
     "bdnsCode": "942798",
@@ -722,6 +752,16 @@
     "publishedAt": "2026-12-14"
    },
    {
+    "bdnsCode": "948769",
+    "title": "Beca de formación para personas graduadas en Sociología en el Servicio Navarro de Empleo-Nafar Lansare",
+    "organism": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "El plazo de presentación de solicitudes se iniciará al día siguiente al de publicación en BON — 15 días hábiles contados a partir del siguiente al de la publicación  en el BON.",
+    "url": "www.navarra.es",
+    "publishedAt": "2026-12-15"
+   },
+   {
     "bdnsCode": "945809",
     "title": "Subvención a la Fundación BAI para el desarrollo de actividades de proyección externa durante los años 2026 y 2027",
     "organism": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
@@ -770,16 +810,6 @@
     "windowText": "A partir del siguiente al de la publicación en el Boletín Oficial de Navarra. — 15 días hábiles a partir del siguiente al de la publicación en el Boletín Oficial de Navarra.",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939647",
     "publishedAt": "2026-11-04"
-   },
-   {
-    "bdnsCode": "939142",
-    "title": "Ayudas económicas para familias con menores en edad escolar (entre los 3 y 21 años) con necesidades educativas especiales dirigidas a paliar los gastos derivados de las actividades durante las vacaciones escolares de Navidad de 26 y Semana Santa/verano 27",
-    "organism": "DEPARTAMENTO DE EDUCACION",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "A partir de la fecha de publicación — Base sexta. - Plazos de presentación de solicitudes.",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939142",
-    "publishedAt": "2026-10-30"
    }
   ],
   "VC": [
@@ -868,16 +898,6 @@
   ],
   "GA": [
    {
-    "bdnsCode": "925541",
-    "title": "Convenio de colaboración entre a Consellería de Cultura, Lingua e Xuventude e a Fundación Semana Verde de Galicia para a organización e o desenvolvemento dun Encontro informático no ano 2026",
-    "organism": "CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-15",
-    "windowText": "01/01/2026",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/925541",
-    "publishedAt": "2026-08-19"
-   },
-   {
     "bdnsCode": "927442",
     "title": "Convenio de Colaboración entre a Conselleria de Política Social e Igualdade e Cruz Roja Española en Galicia para a execución do programa sen Teito de apoio a persoas sen fogar ou en situación de vulnerabilidade extrema, no exercicio 2026.",
     "organism": "CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD",
@@ -896,6 +916,26 @@
     "windowText": "Será de 1 mes contado a partir del día siguiente de la publicación de la orden en el Diario Oficial  — 11 de enero de 2027",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947512",
     "publishedAt": "2026-12-09"
+   },
+   {
+    "bdnsCode": "948704",
+    "title": "Resolución pola que se establecen as bases reguladoras das axudas do Programa de rehabilitación integral de edificios de vivendas e nas vivendas e se procede á súa convocatoria para o ano 2027",
+    "organism": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+    "opensAt": "2027-01-11",
+    "closesAt": "2027-03-11",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948704",
+    "publishedAt": "2026-12-15"
+   },
+   {
+    "bdnsCode": "948702",
+    "title": "Resolución pola que se establecen as bases reguladoras das axudas do Programa de rehabilitación integral de edificios de vivendas e nas vivendas e se procede á súa convocatoria para o ano 2027",
+    "organism": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+    "opensAt": "2027-01-11",
+    "closesAt": "2027-03-11",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948702",
+    "publishedAt": "2026-12-15"
    },
    {
     "bdnsCode": "945290",
@@ -1022,6 +1062,16 @@
   ],
   "RI": [
    {
+    "bdnsCode": "948629",
+    "title": "Becas I+D 2026 (Ejecución 2027)",
+    "organism": "AGENCIA DE DESARROLLO ECONÓMICO DE LA RIOJA",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "Desde la publicación de la convocatoria en el BOR — Sin determinar hasta la publicación de la convocatoria en el BOR",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948629",
+    "publishedAt": "2026-12-15"
+   },
+   {
     "bdnsCode": "943750",
     "title": "Ayudas gratuidad total comedor curso 2026/2027",
     "organism": "CONSEJERÍA DE EDUCACIÓN Y EMPLEO",
@@ -1077,6 +1127,26 @@
    }
   ],
   "MC": [
+   {
+    "bdnsCode": "948575",
+    "title": "Decreto 252/2026, de 5 de noviembre, por el que se regula la conc.directa de subv.a los ayuntamientos y mancomunidades de la Región de Murcia para el desarrollo de planes/programas de prevención de adicciones para el año 2026.Ayto.Alguazas",
+    "organism": "CONSEJERÍA DE SALUD",
+    "opensAt": "2026-01-01",
+    "closesAt": "2026-12-31",
+    "windowText": null,
+    "url": "https://sede.carm.es/web/pagina?IDCONTENIDO=11&IDTIPO=180 ",
+    "publishedAt": "2026-12-15"
+   },
+   {
+    "bdnsCode": "948569",
+    "title": "Decreto 252/2026, de 5 de noviembre, por el que se regula la concesión directa de subvenciones a los ayuntamientos y mancomunidades de la Región de Murcia para el desarrollo de planes/programas de prevención de adicciones para el año 2026.Ayto.Aguilas",
+    "organism": "CONSEJERÍA DE SALUD",
+    "opensAt": "2026-01-01",
+    "closesAt": "2026-12-31",
+    "windowText": null,
+    "url": "https://sede.carm.es/web/pagina?IDCONTENIDO=11&IDTIPO=180 ",
+    "publishedAt": "2026-12-15"
+   },
    {
     "bdnsCode": "945757",
     "title": "CONCESIÓN DIRECTA SUBVENCIÓN A LA UNIV. MURCIA Y UNIV. POLITÉC. CARTAGENA PARA  PROGRAMA ESTANCIASESTUDIO DIRIGIDO A MURCIANOS Y SUS DESCENDIENTES RESIDENTES EN EL EXTERIOR, DURANTE CURSO ACADÉMICO 2026/2027",
