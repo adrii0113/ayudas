@@ -314,11 +314,18 @@
     "checkedAt": "2026-12-16",
     "agents": {
       "citations": "pass",
-      "links": "pass",
+      "links": "uncertain",
       "deadlines": "skipped",
       "parameters": "pass"
     },
-    "findings": [],
+    "findings": [
+      {
+        "agent": "links",
+        "severity": "warning",
+        "message": "HTTP 502",
+        "sourceUrl": "https://imv.seg-social.es/"
+      }
+    ],
     "models": []
   },
   "conciliacion-reduccion-jornada-excedencia-castilla-y-leon": {
@@ -953,11 +960,18 @@
     "checkedAt": "2026-12-16",
     "agents": {
       "citations": "pass",
-      "links": "pass",
+      "links": "uncertain",
       "deadlines": "skipped",
       "parameters": "pass"
     },
-    "findings": [],
+    "findings": [
+      {
+        "agent": "links",
+        "severity": "warning",
+        "message": "HTTP 502",
+        "sourceUrl": "https://imv.seg-social.es/"
+      }
+    ],
     "models": []
   },
   "pension-no-contributiva-invalidez": {
@@ -1000,7 +1014,16 @@
       "parameters": "skipped"
     },
     "findings": [],
-    "models": []
+    "models": [],
+    "lastFailedAttempt": {
+      "checkedAt": "2026-12-16",
+      "agents": {
+        "citations": "fail",
+        "links": "pass",
+        "deadlines": "skipped",
+        "parameters": "skipped"
+      }
+    }
   },
   "reconocimiento-dependencia-castilla-y-leon": {
     "version": 2,
@@ -1136,7 +1159,7 @@
       "checkedAt": "2026-12-16",
       "agents": {
         "citations": "uncertain",
-        "links": "pass",
+        "links": "uncertain",
         "deadlines": "skipped",
         "parameters": "pass"
       }
