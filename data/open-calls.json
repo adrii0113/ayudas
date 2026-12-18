@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17",
+ "generatedAt": "2026-12-18",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -404,6 +404,26 @@
   ],
   "CM": [
    {
+    "bdnsCode": "949315",
+    "title": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+    "organism": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+    "opensAt": null,
+    "closesAt": "2027-10-31",
+    "windowText": "A partir del día siguiente al de la publicación de la convocatoria y de su extracto en el DOCM",
+    "url": "www.jccm.es",
+    "publishedAt": "2026-12-17"
+   },
+   {
+    "bdnsCode": "949378",
+    "title": "Resolución de 15/12/2026, por la que se aprueba la convocatoria de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras desempleadas (Modalidad II), con compromiso de contratación, p",
+    "organism": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+    "opensAt": null,
+    "closesAt": "2027-11-30",
+    "windowText": "Desde el día siguiente al de la publicación de la resolución y de su extracto en el DOCM",
+    "url": "www.jccm.es",
+    "publishedAt": "2026-12-17"
+   },
+   {
     "bdnsCode": "948317",
     "title": "Resolución de 11/12/2026: disponibilidad presupuestaria ayudas Acogimiento Familiar 2027",
     "organism": "DIRECCIÓN GENERAL DE INFANCIA Y FAMILIA",
@@ -462,6 +482,16 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947493",
     "publishedAt": "2026-12-09"
+   },
+   {
+    "bdnsCode": "949492",
+    "title": "Resolución de 15/12/2026, por la que se aprueba la convocatoria de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras desempleadas (Modalidad II), con compromiso de contratación, p",
+    "organism": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "Desde la incorporación a la acción formativa/práctica no laboral/periodo de formación empresa — Un mes desde la incorporación a la formativa/práctica no laboral/periodo de formación empresa",
+    "url": "www.jccm.es",
+    "publishedAt": "2026-12-17"
    },
    {
     "bdnsCode": "945336",
@@ -524,6 +554,36 @@
     "windowText": null,
     "url": "Portal tràmits",
     "publishedAt": "2026-12-14"
+   },
+   {
+    "bdnsCode": "949435",
+    "title": "Resolución EMT/ /,de de 2026, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación profesional para el empleo promovidas por",
+    "organism": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "opensAt": "2027-01-11",
+    "closesAt": "2027-07-30",
+    "windowText": "30 de noviembre de 2021",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949435",
+    "publishedAt": "2026-12-17"
+   },
+   {
+    "bdnsCode": "949439",
+    "title": "Resolución EMT/    /2026, de de , por la que se aprueba la convocatoria anticipada para el año 2027 en relación con la concesión de becas de alojamiento y manutención a las personas beneficiarias del programa Eurodyssey en Catalunya",
+    "organism": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "opensAt": "2027-02-01",
+    "closesAt": "2027-08-31",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949439",
+    "publishedAt": "2026-12-17"
+   },
+   {
+    "bdnsCode": "949619",
+    "title": "Subvención a la Fundación Universitaria Balmes para la financiación de la Convocatoria de Beques estudiantes 2026-2027",
+    "organism": "DEPARTAMENT DE RECERCA I UNIVERSITATS",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949619",
+    "publishedAt": "2026-12-17"
    },
    {
     "bdnsCode": "948819",
@@ -623,26 +683,6 @@
     "closesAt": null,
     "windowText": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial — 01 Mesos",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939309",
-    "publishedAt": "2026-11-02"
-   },
-   {
-    "bdnsCode": "939286",
-    "title": "Gastos de sepelio, traslado o repatriación del cuerpo al país de orígen de las mujeres víctimas mortales de violencia machista",
-    "organism": "DEPARTAMENT D'IGUALTAT I FEMINISME",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939286",
-    "publishedAt": "2026-11-02"
-   },
-   {
-    "bdnsCode": "939285",
-    "title": "Prestaciones de Violencia Machista indemnizaciones económicas Ley 5/2008",
-    "organism": "DEPARTAMENT D'IGUALTAT I FEMINISME",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939285",
     "publishedAt": "2026-11-02"
    },
    {
