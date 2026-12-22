@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21",
+ "generatedAt": "2026-12-22",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -378,6 +378,16 @@
     "windowText": null,
     "url": "https://www.cantabria.es/web/atencion-a-la-ciudadania/ayudas-y-subvenciones",
     "publishedAt": "2026-10-08"
+   },
+   {
+    "bdnsCode": "950145",
+    "title": "Ayudas complementarias a las movilidades de alumnado Erasmus+ de F.P de grado superior en centros sostenidos con fondos públicos de la Comunidad Autónoma de Cantabria para la realización de la formación en empresa (FEM). Sept a dic. 2026",
+    "organism": "CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y UNIVERSIDADES",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "al día siguiente al de publicación en el BOC del extracto de la convocatoria — Diez días hábiles contados desde la publicación del extracto de la convocatoria en el BOC",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950145",
+    "publishedAt": "2026-12-21"
    }
   ],
   "CL": [
@@ -393,12 +403,12 @@
    },
    {
     "bdnsCode": "949761",
-    "title": "Resolución de 18 de diciembre de la Vicepresidencia segunda de la Junta de Castilla y León por la que se convoca el bono alquiler joven en la comunidad de Castilla y León",
+    "title": "Resolución de 18 de diciembre de 2026, de la Vicepresidencia segunda de la Junta de Castilla y León por la que se convoca el bono alquiler joven en la comunidad de Castilla y León",
     "organism": "VICEPRESIDENCIA SEGUNDA",
     "opensAt": "2026-12-28",
     "closesAt": "2027-12-31",
     "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949761",
+    "url": "https://www.tramitacastillayleon.jcyl.es",
     "publishedAt": "2026-12-18"
    }
   ],
@@ -584,6 +594,16 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949439",
     "publishedAt": "2026-12-17"
+   },
+   {
+    "bdnsCode": "950554",
+    "title": "Resolución de 21 de diciembre, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación promovidas por el CFCC  (Ref. BDNS xxxxx).",
+    "organism": "CONSORCI PER A LA FORMACIÓ CONTÍNUA DE CATALUNYA",
+    "opensAt": "2027-01-30",
+    "closesAt": "2027-10-01",
+    "windowText": "31 de diciembre de 2022",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950554",
+    "publishedAt": "2026-12-21"
    },
    {
     "bdnsCode": "949619",
@@ -1018,6 +1038,16 @@
     "publishedAt": "2026-12-09"
    },
    {
+    "bdnsCode": "950255",
+    "title": "Orden de 10 de diciembre de 2026 por la que se establecen las bases reguladoras y se convocan ayudas de movilidad, complementarias a las concedidas por la Unión Europea, para el alumnado de las universidades del Sistema universitario de Galicia que partic",
+    "organism": "CONSELLERÍA DE EDUCACIÓN, CIENCIA, UNIVERSIDADES E FORMACIÓN PROFESIONAL",
+    "opensAt": "2027-01-05",
+    "closesAt": "2027-02-04",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950255",
+    "publishedAt": "2026-12-21"
+   },
+   {
     "bdnsCode": "949017",
     "title": "Resolución por la que se establecen las bases reguladoras de las subvenciones del programa de ayuda al alquiler de vivienda en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual (LÍNEA A)",
     "organism": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
@@ -1036,6 +1066,16 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949016",
     "publishedAt": "2026-12-16"
+   },
+   {
+    "bdnsCode": "950420",
+    "title": "Resolución por la que se establecen las bases reguladoras aplicables a la concesión de las subvenciones del programa de ayudas de rehabilitación de viviendas en el rural y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+    "organism": "INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+    "opensAt": "2027-01-11",
+    "closesAt": "2027-03-11",
+    "windowText": null,
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950420",
+    "publishedAt": "2026-12-21"
    },
    {
     "bdnsCode": "948704",
