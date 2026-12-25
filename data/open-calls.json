@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24",
+ "generatedAt": "2026-12-25",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -726,16 +726,6 @@
     "publishedAt": "2026-11-16"
    },
    {
-    "bdnsCode": "940897",
-    "title": "Convenio práctiques académicas ques externes amb la Fundació Universitat Autònoma de Barcelona",
-    "organism": "CONSORCI D'EDUCACIÓ DE BARCELONA",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940897",
-    "publishedAt": "2026-11-09"
-   },
-   {
     "bdnsCode": "939309",
     "title": "Subvenciones destinadas a la formación de maquinistas",
     "organism": "DEPARTAMENT DE TERRITORI, HABITATGE I TRANSICIÓ ECOLÒGICA",
@@ -910,6 +900,16 @@
     "windowText": "El plazo comienza al día siguiente de su publicación en el BON — 30/11/2027",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948363",
     "publishedAt": "2026-12-14"
+   },
+   {
+    "bdnsCode": "951828",
+    "title": "Convocatoria de Becas de Educación Especial y Ayudas para alumnado con Necesidades Específicas de Apoyo Educativo para el curso 2026/2027",
+    "organism": "DEPARTAMENTO DE EDUCACION",
+    "opensAt": null,
+    "closesAt": null,
+    "windowText": "A partir de la fecha de publicación en BON — 15 días hábiles a partir de la publicación en BON",
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951828",
+    "publishedAt": "2026-12-24"
    },
    {
     "bdnsCode": "948769",
@@ -1114,16 +1114,6 @@
     "windowText": "Día siguiente al de la publicación de la resolución de convocatoria y extracto en el DOE — Un año desde la publicación de la convocatoria y el extracto en el DOE",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950601",
     "publishedAt": "2026-12-22"
-   },
-   {
-    "bdnsCode": "940860",
-    "title": "Ayudas curso 2026/2027 individualizadas de transporte y/o comedor escolar, según Resolución de 28 de octubre de 2026",
-    "organism": "ENTE PÚBLICO EXTREMEÑO DE SERVICIOS EDUCATIVOS COMPLEMENTARIOS",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Desde el día siguiente al de la publicación de la convocatoria en D.O.E. — Quince días hábiles contados desde el día siguiente al de la publicación convocat. en DOE",
-    "url": "https://www.juntaex.es/w/0702624",
-    "publishedAt": "2026-11-09"
    }
   ],
   "GA": [
@@ -1456,16 +1446,6 @@
     "windowText": "Sin plazo de solicitud — Sin plazo de solicitud",
     "url": "https://sede.carm.es",
     "publishedAt": "2026-12-01"
-   },
-   {
-    "bdnsCode": "940856",
-    "title": "RESOLUCIÓN DE LA DIRECCIÓN GERENCIAL DEL IMAS, POR LA QUE SE CONVOCAN SUBVENCIONES DESTINADAS A PERSONAS CON ESCLEROSIS LATERAL AMIOTRÓFICA (ELA) U OTRAS ENFERMEDADES O PROCESOS DE ALTA COMPLEJIDAD Y CURSO IRREVERSIBLE EN LA REGIÓN DE MURCIA. 2026",
-    "organism": "INSTITUTO MURCIANO DE ACCIÓN SOCIAL (I.M.A.S.)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Al día siguiente de su publicación en el BORM — 18/11/2026",
-    "url": "https://sede.carm.es/web/pagina?IDCONTENIDO=4463&IDTIPO=240&RASTRO=c$m40288",
-    "publishedAt": "2026-11-09"
    }
   ]
  }
