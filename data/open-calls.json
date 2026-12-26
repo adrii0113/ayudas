@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-26",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -356,16 +356,6 @@
     "windowText": "SDF2026TF00069 Ayudas de emergencia social 2026 — SDF2026TF00069 Ayudas de emergencia social 2026",
     "url": "www.gobiernodecanarias.org.dgijif",
     "publishedAt": "2026-09-14"
-   },
-   {
-    "bdnsCode": "941250",
-    "title": "Subvenciones a empresas y organismos equiparados  del sector privado que hayan participado en la formación profesional del alumnado  de ciclos formativos de Grados D y E de Formación profesional, CURSO 2025/2026",
-    "organism": "CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Al día siguiente de publicación del extracto — A los 20 días siguientes desde el día de publicación del extracto",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941250",
-    "publishedAt": "2026-11-10"
    },
    {
     "bdnsCode": "934194",
@@ -1338,16 +1328,6 @@
     "windowText": "A les 13.00.00 hores del 26 de febrer de 2027",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947248",
     "publishedAt": "2026-12-08"
-   },
-   {
-    "bdnsCode": "940987",
-    "title": "Complemento autonòmico Bono Social Térmico 2024",
-    "organism": "DIRECCIÓN GENERAL DE PLANIFICACIÓN Y SERVICIOS SOCIALES",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940987",
-    "publishedAt": "2026-11-10"
    }
   ],
   "RI": [
