@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26",
+ "generatedAt": "2026-12-27",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -164,16 +164,6 @@
     "windowText": null,
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938813",
     "publishedAt": "2026-10-29"
-   },
-   {
-    "bdnsCode": "926926",
-    "title": "ORDEN Consejera Economía, Competitividad y Empleo, por la que se convoca para el 2026, programa becas y ayudas para personas trabajadoras desempleadas que participen en acciones formativas y formación en empresa u organismo equiparado, aprobadas en 2026",
-    "organism": "INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
-    "opensAt": null,
-    "closesAt": "2026-12-31",
-    "windowText": "Desde el día siguiente a la publicación en BOA ",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/926926",
-    "publishedAt": "2026-08-28"
    },
    {
     "bdnsCode": "945389",
