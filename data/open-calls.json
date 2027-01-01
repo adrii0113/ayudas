@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31",
+ "generatedAt": "2027-01-01",
  "source": "Base de Datos Nacional de Subvenciones (BDNS), infosubvenciones.es",
  "byRegion": {
   "AN": [
@@ -116,56 +116,6 @@
   ],
   "AR": [
    {
-    "bdnsCode": "945014",
-    "title": "AYUDAS ART 27 L.O. 1/2004  IAM_2026_AYU27HU3",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": "2026-08-24",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945014",
-    "publishedAt": "2026-11-26"
-   },
-   {
-    "bdnsCode": "940478",
-    "title": "AYUDA ART 27 L.O.1/2004 IAM_2026_AYU27ZA16",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": "2026-07-23",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940478",
-    "publishedAt": "2026-11-06"
-   },
-   {
-    "bdnsCode": "940474",
-    "title": "AYUDA ART 27 LEY 1/2004 IAM_2026_AYU27ZA19",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": "2026-09-09",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940474",
-    "publishedAt": "2026-11-06"
-   },
-   {
-    "bdnsCode": "939008",
-    "title": "AYUDA ART 27 IAM_2026_AYU27TE3",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939008",
-    "publishedAt": "2026-10-30"
-   },
-   {
-    "bdnsCode": "938813",
-    "title": "AYUDA ART 27 IAM_2025_AYU27HU3",
-    "organism": "INSTITUTO ARAGONÉS DE LA MUJER (IAM)",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938813",
-    "publishedAt": "2026-10-29"
-   },
-   {
     "bdnsCode": "945389",
     "title": "Ayudas a personas becarias auxiliares de conversación con destino en centros educativos de la Comunidad Autónoma de Aragón, seleccionados por el Ministerio de Educación, Formación Profesional y Deportes del 1 de diciembre de 2026 al 31 de mayo de 2027.",
     "organism": "DIRECCIÓN GENERAL DE POLÍTICA EDUCATIVA, ORDENACIÓN ACADÉMICA Y EDUCACIÓN PERMANENTE",
@@ -198,146 +148,6 @@
   ],
   "CN": [
    {
-    "bdnsCode": "951068",
-    "title": "SDF2026TF00110 Ayudas de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-09-18",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00110 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-12-22"
-   },
-   {
-    "bdnsCode": "947073",
-    "title": "SDF2026TF00010 Ayudas de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-01-22",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00010 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-12-04"
-   },
-   {
-    "bdnsCode": "946837",
-    "title": "SDF2026TF00032 Ayuda Emergencia Social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-03-15",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00032 Ayuda Emergencia Social 2026 — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org/dsidj",
-    "publishedAt": "2026-12-03"
-   },
-   {
-    "bdnsCode": "946834",
-    "title": "SDF2026TF00119 Ayuda Emergencia Social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-09-30",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00119 Ayuda Emergencia Social 2026 — Sin  plazo de solicitud",
-    "url": "www.gobiernodecanarias.org/dsidj",
-    "publishedAt": "2026-12-03"
-   },
-   {
-    "bdnsCode": "946503",
-    "title": "SDF2026TF00138 Ayudas de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-11-05",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00138 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-12-02"
-   },
-   {
-    "bdnsCode": "946502",
-    "title": "SDFTF2026TF00121 Ayudas de emergencia social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-10-07",
-    "closesAt": "2026-12-31",
-    "windowText": "SDFTF2026TF00121 Ayudas de emergencia social 2026 — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org.dgijif",
-    "publishedAt": "2026-12-02"
-   },
-   {
-    "bdnsCode": "937605",
-    "title": "FUNCIONAMIENTO DE LA ENTIDAD Y DESARROLLO DE SUS FINES ESTATUTARIOS",
-    "organism": "PRESIDENCIA DEL GOBIERNO",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937605",
-    "publishedAt": "2026-10-23"
-   },
-   {
-    "bdnsCode": "936305",
-    "title": "Ayuda Emergencia Social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-07-28",
-    "closesAt": "2026-12-31",
-    "windowText": "Sin plazo de solicitud — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org/dsidj",
-    "publishedAt": "2026-10-19"
-   },
-   {
-    "bdnsCode": "935024",
-    "title": "Ayuda Emergencia Social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-02-11",
-    "closesAt": "2026-12-31",
-    "windowText": "Sin plazo de solicitud — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org/dsidj",
-    "publishedAt": "2026-10-13"
-   },
-   {
-    "bdnsCode": "935023",
-    "title": "Ayuda Emergencia Social 2026",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-06-19",
-    "closesAt": "2026-12-31",
-    "windowText": "Sin plazo de solicitud — Sin plazo de solicitud",
-    "url": "www.gobiernodecanarias.org/dsidj",
-    "publishedAt": "2026-10-13"
-   },
-   {
-    "bdnsCode": "935010",
-    "title": "SUFRAGAR GASTOS EQUIPAMIENTO",
-    "organism": "PRESIDENCIA DEL GOBIERNO",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935010",
-    "publishedAt": "2026-10-13"
-   },
-   {
-    "bdnsCode": "935009",
-    "title": "Desarrollo de la salud comunitaria en el noroeste de Gambia",
-    "organism": "PRESIDENCIA DEL GOBIERNO",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935009",
-    "publishedAt": "2026-10-13"
-   },
-   {
-    "bdnsCode": "932466",
-    "title": "SDF2026TF00067 Ayuda Emergencia Social",
-    "organism": "CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-    "opensAt": "2026-05-12",
-    "closesAt": "2026-12-31",
-    "windowText": "SDF2026TF00067 Ayuda Emergencia Social 2026 — SDF2026TF00067Ayuda Emergencia Social 2026",
-    "url": "www.gobiernodecanarias.org/dsidj",
-    "publishedAt": "2026-09-30"
-   },
-   {
-    "bdnsCode": "930800",
-    "title": "CONVOCATORIA DEL BONO ALQUILER JOVEN PARA FACILITAR EL DISFRUTE DE UNA VIVIENDA O HABITACIÓN EN ALQUILER",
-    "organism": "INSTITUTO CANARIO DE LA VIVIENDA",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/930800",
-    "publishedAt": "2026-09-21"
-   },
-   {
     "bdnsCode": "934194",
     "title": "TRASLADO DE FALLECIDO A SU ISLA DE REFERENCIA O PROCEDENCIA 2026",
     "organism": "SERVICIO CANARIO DE LA SALUD",
@@ -349,16 +159,6 @@
    }
   ],
   "CB": [
-   {
-    "bdnsCode": "934243",
-    "title": "Subvención Nominativa a la Universidad de Cantabria destinada a la realización de cursos de verano en el 2026.",
-    "organism": "CONSEJERÍA DE INCLUSIÓN SOCIAL, JUVENTUD, FAMILIAS E IGUALDAD",
-    "opensAt": "2026-05-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.cantabria.es/web/atencion-a-la-ciudadania/ayudas-y-subvenciones",
-    "publishedAt": "2026-10-08"
-   },
    {
     "bdnsCode": "950145",
     "title": "Ayudas complementarias a las movilidades de alumnado Erasmus+ de F.P de grado superior en centros sostenidos con fondos públicos de la Comunidad Autónoma de Cantabria para la realización de la formación en empresa (FEM). Sept a dic. 2026",
@@ -556,16 +356,6 @@
   ],
   "CT": [
    {
-    "bdnsCode": "939377",
-    "title": "Reembolso prestación de orfandad 2026",
-    "organism": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939377",
-    "publishedAt": "2026-11-03"
-   },
-   {
     "bdnsCode": "946400",
     "title": "Convocatoria de ayudas al estudiantado universitario de centros adscritos (ACA 2026-2027)",
     "organism": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
@@ -686,56 +476,6 @@
     "publishedAt": "2026-11-17"
    },
    {
-    "bdnsCode": "942289",
-    "title": "Convenio Jaquim Montserrat del 22-09-26 al 14-01-2027",
-    "organism": "CONSORCI DE SERVEIS UNIVERSITARIS DE CATALUNYA (CSUC)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.csuc.cat/ca/treballa-al-csuc",
-    "publishedAt": "2026-11-16"
-   },
-   {
-    "bdnsCode": "942287",
-    "title": "Convenio CCUC Ingrid Asensio del 2-11-26 al 10-09-27",
-    "organism": "CONSORCI DE SERVEIS UNIVERSITARIS DE CATALUNYA (CSUC)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.csuc.cat/ca/treballa-al-csuc",
-    "publishedAt": "2026-11-16"
-   },
-   {
-    "bdnsCode": "942285",
-    "title": "Convenio OiS David Jaquin del 6-11-26 al 22-03-27",
-    "organism": "CONSORCI DE SERVEIS UNIVERSITARIS DE CATALUNYA (CSUC)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.csuc.cat/ca/treballa-al-csuc",
-    "publishedAt": "2026-11-16"
-   },
-   {
-    "bdnsCode": "942283",
-    "title": "Convenioo Roger Font del 9-11-26 al 24-04-27",
-    "organism": "CONSORCI DE SERVEIS UNIVERSITARIS DE CATALUNYA (CSUC)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": "https://www.csuc.cat/ca/treballa-al-csuc",
-    "publishedAt": "2026-11-16"
-   },
-   {
-    "bdnsCode": "942279",
-    "title": "Convenio AiP Alen Danielyan del 9-11-26 al 05-05-27",
-    "organism": "CONSORCI DE SERVEIS UNIVERSITARIS DE CATALUNYA (CSUC)",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "Sense termini de presentació de sol·licitud — Sense termini de presentació de sol·licitud",
-    "url": " https://www.csuc.cat/ca/treballa-al-csuc",
-    "publishedAt": "2026-11-16"
-   },
-   {
     "bdnsCode": "939309",
     "title": "Subvenciones destinadas a la formación de maquinistas",
     "organism": "DEPARTAMENT DE TERRITORI, HABITATGE I TRANSICIÓ ECOLÒGICA",
@@ -766,18 +506,7 @@
     "publishedAt": "2026-10-21"
    }
   ],
-  "CE": [
-   {
-    "bdnsCode": "946649",
-    "title": "CONVENIO SUBVENCIÓN NOMINATIVA PROYECTO INTERVENCIÓN COMUNITARIA INTERCULTURAL (ICI) CRUZ ROJA 2026",
-    "organism": "CONSEJERÍA DE SANIDAD Y SERVICIOS SOCIALES",
-    "opensAt": "2026-12-03",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946649",
-    "publishedAt": "2026-12-03"
-   }
-  ],
+  "CE": [],
   "MD": [
    {
     "bdnsCode": "952290",
@@ -950,16 +679,6 @@
     "windowText": "Pendiente — Pendiente",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943368",
     "publishedAt": "2026-11-19"
-   },
-   {
-    "bdnsCode": "942252",
-    "title": "convocatoria de dos becas de formación para personas graduadas en Derecho con destino en la Secretaría General Técnica del Departamento de Derechos Sociales, Economía Social y Empleo.",
-    "organism": "AGENCIA NAVARRA DE AUTONOMÍA Y DESARROLLO DE LAS PERSONAS",
-    "opensAt": null,
-    "closesAt": null,
-    "windowText": "pte — pte",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942252",
-    "publishedAt": "2026-11-16"
    }
   ],
   "VC": [
@@ -1197,16 +916,6 @@
    }
   ],
   "GA": [
-   {
-    "bdnsCode": "927442",
-    "title": "Convenio de Colaboración entre a Conselleria de Política Social e Igualdade e Cruz Roja Española en Galicia para a execución do programa sen Teito de apoio a persoas sen fogar ou en situación de vulnerabilidade extrema, no exercicio 2026.",
-    "organism": "CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD",
-    "opensAt": "2026-09-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/927442",
-    "publishedAt": "2026-09-02"
-   },
    {
     "bdnsCode": "947512",
     "title": "ORDEN de 26 de noviembre de 2026 , por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles sin",
@@ -1486,16 +1195,6 @@
   "PV": [],
   "AS": [
    {
-    "bdnsCode": "940580",
-    "title": "CONCESIÓN DIRECTA ALUMNOS ESCUELAS TALLER",
-    "organism": "SERVICIO PÚBLICO DE EMPLEO DEL PRINCIPADO DE ASTURIAS",
-    "opensAt": "2026-04-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940580",
-    "publishedAt": "2026-11-06"
-   },
-   {
     "bdnsCode": "952308",
     "title": "Resolución de ayuda directa gastos incurridos por tratamiento médico menor acogido",
     "organism": "CONSEJERÍA DE DERECHOS SOCIALES Y BIENESTAR",
@@ -1507,26 +1206,6 @@
    }
   ],
   "MC": [
-   {
-    "bdnsCode": "948575",
-    "title": "Decreto 252/2026, de 5 de noviembre, por el que se regula la conc.directa de subv.a los ayuntamientos y mancomunidades de la Región de Murcia para el desarrollo de planes/programas de prevención de adicciones para el año 2026.Ayto.Alguazas",
-    "organism": "CONSEJERÍA DE SALUD",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://sede.carm.es/web/pagina?IDCONTENIDO=11&IDTIPO=180 ",
-    "publishedAt": "2026-12-15"
-   },
-   {
-    "bdnsCode": "948569",
-    "title": "Decreto 252/2026, de 5 de noviembre, por el que se regula la concesión directa de subvenciones a los ayuntamientos y mancomunidades de la Región de Murcia para el desarrollo de planes/programas de prevención de adicciones para el año 2026.Ayto.Aguilas",
-    "organism": "CONSEJERÍA DE SALUD",
-    "opensAt": "2026-01-01",
-    "closesAt": "2026-12-31",
-    "windowText": null,
-    "url": "https://sede.carm.es/web/pagina?IDCONTENIDO=11&IDTIPO=180 ",
-    "publishedAt": "2026-12-15"
-   },
    {
     "bdnsCode": "945757",
     "title": "CONCESIÓN DIRECTA SUBVENCIÓN A LA UNIV. MURCIA Y UNIV. POLITÉC. CARTAGENA PARA  PROGRAMA ESTANCIASESTUDIO DIRIGIDO A MURCIANOS Y SUS DESCENDIENTES RESIDENTES EN EL EXTERIOR, DURANTE CURSO ACADÉMICO 2026/2027",
